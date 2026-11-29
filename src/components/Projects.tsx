@@ -3,8 +3,8 @@ import HuskStory from './HuskStory';
 import AlmsommerStory from './AlmsommerStory';
 import { ArrowRight, ExternalArrow } from './Icons';
 import { SCHAFI_URL } from '../links';
-import schafiBrowser from '../assets/schafi/play-browser.webp';
-import schafiPhone from '../assets/schafi/game-phone.webp';
+import schafiBrowser from '../assets/schafi/hochzeit-kontra.webp';
+import schafiPhone from '../assets/schafi/app-home.webp';
 import huskHomeLight from '../assets/husk/home-en-light.webp';
 import huskHomeDark from '../assets/husk/home-en-dark.webp';
 import almsommerImage from '../assets/almsommer/menu-landscape.webp';
@@ -41,20 +41,20 @@ function Projects() {
 
             <article className="card card--featured" aria-labelledby="schafi-title">
                 <div className="card__media schafi-cover">
-                    <img src={schafiBrowser} width={1600} height={1095} alt="A Sauspiel in the browser: three opponents, the trick in the middle, your hand below" />
-                    <img className="schafi-cover-phone" src={schafiPhone} width={600} height={1338} alt="A trick in progress on a phone" />
+                    <img src={schafiBrowser} width={1600} height={951} alt="A Hochzeit with Kontra in the browser: three players around the table, the trick in the middle, your hand below" />
+                    <img className="schafi-cover-phone" src={schafiPhone} width={600} height={1300} alt="The app’s home screen on a phone, with the Schafi logo" />
                 </div>
                 <div className="card__body">
                     <p className="label label--accent">Featured · Solo project</p>
                     <h3 id="schafi-title" className="h3-lg">Schafi – Schafkopf for everyone</h3>
                     <p className="text-secondary">
                         The Bavarian card game for Android, iOS and the web. Play online with friends at your own
-                        Stammtisch, join an open table, or play three computer opponents that think ahead. A guided
-                        first game teaches the rules.
+                        Stammtisch, join an open table, or play three computer opponents that think ahead. Schafi, the
+                        sheep I drew as mascot and app icon, teaches the rules in short lessons.
                     </p>
                     <dl className="facts facts--card">
-                        <div><dt className="label">Role</dt><dd>Concept, design, code and game server</dd></div>
-                        <div><dt className="label">Status</dt><dd>Coming soon to the App Store and Google Play</dd></div>
+                        <div><dt className="label">Role</dt><dd>Concept, illustration, design, code and game server</dd></div>
+                        <div><dt className="label">Status</dt><dd>Launching on the App Store and Google Play</dd></div>
                         <div className="facts-wide"><dt className="label">Stack</dt><dd>React Native · Expo · Colyseus · Supabase · Game AI</dd></div>
                     </dl>
                     <div className="button-row card-actions">

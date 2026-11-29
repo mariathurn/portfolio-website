@@ -524,6 +524,35 @@ p, li, dd { text-wrap: pretty; }
   background: #1F3D30;
 }
 
+/* Phone screens side by side, without the 4:3 box */
+.case-shots--phones img {
+  aspect-ratio: auto;
+  padding: 0;
+  border-radius: 14px;
+  background: none;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+}
+
+.case-shots--three { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-3); }
+
+.case-wide { width: 100%; border-radius: var(--radius-sm); }
+
+/* Schafi's six expressions on the app's green */
+.faces {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr));
+  gap: var(--space-4);
+  padding: var(--space-6);
+  border-radius: var(--radius-sm);
+  background: #1F3D30;
+}
+
+.face { display: flex; flex-direction: column; align-items: center; gap: var(--space-1); text-align: center; }
+.face img { width: 100%; max-width: 160px; margin-bottom: var(--space-2); }
+.face-name { font: 600 1rem/1.35 var(--font-sans); color: #FEFBF3; }
+.face .caption { color: #C9D3C8; }
+
 .decision-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
