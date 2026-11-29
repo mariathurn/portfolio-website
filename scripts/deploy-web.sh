@@ -32,15 +32,11 @@ ls dist/assets/*.js >/dev/null 2>&1 || fail "dist/assets enthält keine Skripte.
 echo "✓ Build geprüft"
 
 # Upload: new and changed files only, hidden ones included, nothing deleted.
+# The lftp commands must stay on one line: split over several lines, lftp
+# runs mirror before it has connected ("mirror: Not connected").
+# --no-perms skips chmod, which the server doesn't know.
 export LFTP_PASSWORD="${DEPLOY_PASSWORD:-}"
-lftp ${DEPLOY_PASSWORD:+--env-password} -u "$DEPLOY_USER" -e "
-  set cmd:fail-exit yes;
-  set sftp:auto-confirm yes;
-  set ftp:ssl-force yes;
-  set ssl:verify-certificate yes;
-  mirror --reverse --only-newer --verbose=1 --exclude-glob .DS_Store dist/ ${DEPLOY_DIR};
-  bye
-" "$DEPLOY_HOST"
+lftp ${DEPLOY_PASSWORD:+--env-password} -u "$DEPLOY_USER" -e "set cmd:fail-exit yes; set sftp:auto-confirm yes; set ftp:ssl-force yes; set ssl:verify-certificate yes; mirror --reverse --only-newer --no-perms --verbose=1 --exclude-glob .DS_Store dist/ ${DEPLOY_DIR}; bye" "$DEPLOY_HOST"
 
 # The live site answers with the new build (its hashed script name).
 bundle=$(grep -o 'assets/[^"]*\.js' dist/index.html | head -1)
