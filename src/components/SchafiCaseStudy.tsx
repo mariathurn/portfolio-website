@@ -6,16 +6,11 @@ import appHome from '../assets/schafi/app-home.webp';
 import lessonTrump from '../assets/schafi/lesson-trump.webp';
 import tableTip from '../assets/schafi/table-tip.webp';
 import hochzeitKontra from '../assets/schafi/hochzeit-kontra.webp';
-import hochzeitSwap from '../assets/schafi/hochzeit-swap.webp';
 import desktopHome from '../assets/schafi/desktop-home.webp';
-import learningPath from '../assets/schafi/learning-path.webp';
-import lessonMistake from '../assets/schafi/lesson-mistake.webp';
 import stammtisch from '../assets/schafi/stammtisch.webp';
-import friends from '../assets/schafi/friends.webp';
-import leaderboard from '../assets/schafi/leaderboard.webp';
+import houseRules from '../assets/schafi/house-rules.webp';
 import deckChoice from '../assets/schafi/deck-choice.webp';
 import scoring from '../assets/schafi/scoring.webp';
-import splash from '../assets/schafi/splash.webp';
 import iconVariants from '../assets/schafi/icon-variants.webp';
 import faceStandard from '../assets/schafi/face-standard.webp';
 import facePleased from '../assets/schafi/face-pleased.webp';
@@ -124,9 +119,9 @@ function SchafiCaseStudy() {
 
                 <div className="container">
                     <div className="case-hero">
-                        <img src={appHome} width={600} height={1300} alt="The home screen: the Schafi logo with Schafi holding a heart and an acorn card, Learn, Tasks and House rules, Play online and Play the computer" />
-                        <img src={lessonTrump} width={600} height={1300} alt="A lesson: Schafi asks which card is trump, four cards to choose from" />
-                        <img src={tableTip} width={600} height={1300} alt="A Sauspiel at the table on a phone, with Schafi’s avatar and a speech bubble in the corner" />
+                        <img src={appHome} width={600} height={1305} alt="The home screen: the Schafi logo with Schafi holding a heart and an acorn card, Learn, Tasks and House rules, Play online and Play the computer" />
+                        <img src={lessonTrump} width={600} height={1305} alt="A lesson: Schafi asks which card is the highest in the game, and a right answer gets “Passt!” with a short explanation" />
+                        <img src={tableTip} width={600} height={1305} alt="A Wenz at the table on a phone, with Schafi’s avatar in the corner" />
                     </div>
                 </div>
 
@@ -170,39 +165,27 @@ function SchafiCaseStudy() {
                                 ))}
                             </ol>
                             <figure className="case-figure">
-                                <img className="case-wide" src={hochzeitSwap} width={1600} height={957} loading="lazy" alt="A Hochzeit on a wide screen: you get the Eichel-Ober and have to give a card in return, with the hint “Choose a card that is not trump”" />
-                                <figcaption className="caption">A Hochzeit: you take your partner’s only trump and give back a card that is not trump. The engine only lets you pick a legal one.</figcaption>
-                            </figure>
-                            <figure className="case-figure">
                                 <div className="case-shots">
-                                    <img src={hochzeitKontra} width={1600} height={951} loading="lazy" alt="The game table on a wide screen: a Hochzeit with Kontra, partner and opponents marked, a trick in the middle" />
-                                    <img src={tableTip} width={600} height={1300} loading="lazy" alt="A game in the portrait layout for phones" />
+                                    <img src={hochzeitKontra} width={1600} height={1200} loading="lazy" alt="The game table on a wide screen: a Herz-Farbwenz with Kontra, partner and opponents marked, a trick in the middle" />
+                                    <img src={tableTip} width={600} height={1305} loading="lazy" alt="A game in the portrait layout for phones" />
                                 </div>
                                 <figcaption className="caption">One table, two layouts: it scales like a browser game, with its own portrait layout for phones.</figcaption>
                             </figure>
                             <figure className="case-figure">
-                                <img className="case-wide" src={desktopHome} width={1600} height={952} loading="lazy" alt="The home screen on a wide screen: the Schafkopf logo with a fan of cards and Play online on the left; friends, the daily and weekly task and the next lesson on the right" />
+                                <img className="case-wide" src={desktopHome} width={1600} height={1200} loading="lazy" alt="The home screen on a wide screen: the Schafkopf logo with a fan of cards and Play online on the left; friends, the daily and weekly task and the next lesson on the right" />
                                 <figcaption className="caption">The home screen on a wide screen: friends, tasks and the next lesson sit beside the one yellow button.</figcaption>
                             </figure>
                             <figure className="case-figure">
                                 <div className="case-shots case-shots--phones">
-                                    <img src={learningPath} width={600} height={1300} loading="lazy" alt="The learning path in chapter 2, Trumps: a finished quiz, a treasure chest and the current lesson “Hearts are trump” with Schafi next to it" />
-                                    <img src={lessonMistake} width={600} height={1300} loading="lazy" alt="A wrong answer in a lesson: “Huch, knapp daneben!” with a short explanation and a Try again button" />
+                                    <img src={stammtisch} width={600} height={1305} loading="lazy" alt="A private Stammtisch with its five-letter table code, the host, one invited player and two free seats with Invite buttons" />
+                                    <img src={houseRules} width={600} height={1305} loading="lazy" alt="House rules: short or long deck, and switches for Geier, Farbgeier, Farbwenz and Ramsch" />
                                 </div>
-                                <figcaption className="caption">The learning path, and what happens after a wrong answer: a hint, not a penalty.</figcaption>
-                            </figure>
-                            <figure className="case-figure">
-                                <div className="case-shots case-shots--phones case-shots--three">
-                                    <img src={stammtisch} width={600} height={1300} loading="lazy" alt="A private Stammtisch with its five-letter table code, the host and three free seats with Invite buttons" />
-                                    <img src={friends} width={600} height={1300} loading="lazy" alt="The friends list: who was online recently, Invite buttons and a link to share" />
-                                    <img src={leaderboard} width={600} height={1300} loading="lazy" alt="The weekly leaderboard with points from this week’s online games" />
-                                </div>
-                                <figcaption className="caption">Playing online: a private Stammtisch shared by code, friends and a weekly leaderboard.</figcaption>
+                                <figcaption className="caption">Playing online: a private Stammtisch, shared by its code, with your own house rules.</figcaption>
                             </figure>
                             <figure className="case-figure">
                                 <div className="case-shots case-shots--phones">
-                                    <img src={deckChoice} width={600} height={1300} loading="lazy" alt="Choosing a deck: Schafi, Bayerisch 1935 and Nürnberger Adler" />
-                                    <img src={scoring} width={600} height={1300} loading="lazy" alt="Scoring after a game: won with 95 points, Schneider, and the coins for each player" />
+                                    <img src={deckChoice} width={600} height={1305} loading="lazy" alt="Choosing a deck: Schafi, Bayerisch 1935 and Nürnberger Adler" />
+                                    <img src={scoring} width={600} height={1305} loading="lazy" alt="Scoring after a Wenz: won with 109 points, Schneider, and the coins for each player" />
                                 </div>
                                 <figcaption className="caption">Three decks to choose from, and scoring done for you after every game.</figcaption>
                             </figure>
@@ -233,13 +216,6 @@ function SchafiCaseStudy() {
                             <figure className="case-figure">
                                 <img className="case-wide" src={iconVariants} width={1600} height={533} loading="lazy" alt="Three app icon variants, each on dark green: Schafi holding a heart and an acorn card, Schafi with cards in the wool, and Schafi with a golden crown" />
                                 <figcaption className="caption">App icon variants. Schafi’s head stays inside the safe zone, so the icon also works on Android.</figcaption>
-                            </figure>
-                            <figure className="case-figure">
-                                <div className="case-shots case-shots--phones">
-                                    <img src={splash} width={600} height={1298} loading="lazy" alt="The splash screen: Schafi with a heart and an acorn card above the SCHAFKOPF wordmark and a yellow line" />
-                                    <img src={appHome} width={600} height={1300} loading="lazy" alt="The home screen the splash screen leads to" />
-                                </div>
-                                <figcaption className="caption">The splash screen: Schafi hops in, then the yellow line under the wordmark draws itself.</figcaption>
                             </figure>
                         </section>
 

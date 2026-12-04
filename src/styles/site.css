@@ -533,8 +533,6 @@ p, li, dd { text-wrap: pretty; }
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
 }
 
-.case-shots--three { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-3); }
-
 .case-wide { width: 100%; border-radius: var(--radius-sm); }
 
 /* Schafi's six expressions on the app's green */
